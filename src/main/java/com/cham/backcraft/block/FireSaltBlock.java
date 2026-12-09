@@ -51,6 +51,7 @@ public class FireSaltBlock extends Block {
     @Override
     public void wasExploded(@NotNull Level level, @NotNull BlockPos pos, @NotNull Explosion explosion) {
         super.wasExploded(level, pos, explosion);
+
         if(level.isClientSide) return;
 
         level.explode(null,

@@ -12,6 +12,7 @@ import com.cham.backcraft.event.CommonEvents;
 import com.cham.backcraft.item.ModCreativeModTabs;
 import com.cham.backcraft.item.ModItems;
 import com.cham.backcraft.item.ModPotions;
+import com.cham.backcraft.worldgen.ModChunkGenerators;
 import com.mojang.logging.LogUtils;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.item.CreativeModeTabs;
@@ -44,6 +45,7 @@ public class Backcraft {
         ModItems.register(modEventBus);
         ModCreativeModTabs.register(modEventBus);
         ModPotions.register(modEventBus);
+        ModChunkGenerators.register(modEventBus);
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (Backcraft) to respond directly to events.
